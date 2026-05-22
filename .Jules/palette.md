@@ -1,0 +1,3 @@
+## 2024-05-23 - Screen Reader Redundancy in Icon Buttons
+**Learning:** In the navigation and top HUD, providing `aria-label` to the parent button is excellent, but screen readers may still try to read the child elements (like the Lucide `item.icon` or the `img` avatar). This causes double-reading or noisy outputs.
+**Action:** When adding `aria-label` to a button, ensure decorative child elements are hidden from assistive tech using `aria-hidden="true"` (for SVG icons) or empty `alt=""` attributes (for images) to prevent redundant announcements. Also, on navigation tabs, use `aria-current="page"` to cleanly indicate active state rather than just relying on visual styling.
