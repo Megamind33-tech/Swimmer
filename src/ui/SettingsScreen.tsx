@@ -48,16 +48,19 @@ export const SettingsScreen = ({ onEngineQuality }: { onEngineQuality?: (preset:
         {sections.map((section) => (
           <div key={section.label} className="space-y-2">
             <div className="flex items-center gap-2 border-b border-[#1E3A57] pb-1.5">
-              <section.icon size={16} style={{ color: section.color }} />
+              <section.icon size={16} style={{ color: section.color }} aria-hidden="true" />
               <h2 className="font-barlow text-sm font-bold uppercase tracking-widest" style={{ color: section.color }}>{section.label}</h2>
             </div>
             <div className="grid gap-2">
               {section.items.map((setting) => (
                 <button key={setting.key} onClick={() => handleToggle(setting.key)} 
+                  role="switch"
+                  aria-checked={setting.state}
                   className="bg-[#0a192f] border border-[#1E3A57] p-3 flex justify-between items-center rounded-sm hover:bg-[#112240] transition-colors cursor-pointer btn-mech w-full text-left">
                   <span className="font-rajdhani text-xs font-bold text-[#F3F7FC] uppercase tracking-wider">{setting.label}</span>
                   <div className={`w-10 h-5 rounded-full p-0.5 transition-colors shrink-0 ml-3 ${setting.state ? `bg-[${section.color}]` : 'bg-[#1E3A57]'}`}
-                    style={{ backgroundColor: setting.state ? section.color : '#1E3A57' }}>
+                    style={{ backgroundColor: setting.state ? section.color : '#1E3A57' }}
+                    aria-hidden="true">
                     <div className={`w-4 h-4 rounded-full bg-[#0a192f] transition-transform ${setting.state ? 'translate-x-5' : 'translate-x-0'}`} />
                   </div>
                 </button>
