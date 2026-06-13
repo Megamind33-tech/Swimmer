@@ -1,0 +1,3 @@
+## 2024-06-13 - Responsive UX Parity in Navigation
+**Learning:** This application extensively uses duplicate responsive DOM structures (e.g., hidden landscape desktop and landscape hidden portrait mobile variants) for its navigation components. When one variant is modified for accessibility, it is easy to overlook the other, resulting in severe accessibility regressions on specific viewport sizes.
+**Action:** When modifying structural UI elements that have responsive classes (like `landscape:hidden` or `hidden landscape:flex`), explicitly verify and apply accessibility enhancements (like `aria-label`, `aria-hidden`, and `aria-current`) to *both* structural versions to ensure consistent UX across all devices.
