@@ -1,0 +1,3 @@
+## 2026-06-20 - Accessible Icon Buttons and Responsive Navigation
+**Learning:** When building responsive navigation with duplicate elements (desktop icon-only vs mobile icon+text), it's critical to ensure both elements use consistent `aria-label` and `aria-current` attributes to prevent screen reader confusion. Additionally, decorative elements within buttons (like icons or visually toggled text) must be explicitly hidden with `aria-hidden="true"`.
+**Action:** Always verify both desktop and mobile versions of responsive components for consistent ARIA labeling, use `aria-hidden="true"` on all non-essential visual elements inside interactive controls, and use empty `alt=""` for images inside labeled buttons.
