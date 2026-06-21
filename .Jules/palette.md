@@ -1,0 +1,3 @@
+## 2024-06-21 - Navigation Structural Parity
+**Learning:** When adding accessibility features (like `aria-current` and `aria-hidden`) to UI components with duplicate responsive markup (e.g., separate desktop and mobile navigation), it is critical to apply the attributes consistently to both structural versions to maintain accessibility parity and prevent regressions depending on viewport size.
+**Action:** Always inspect the file structure fully to find mobile/desktop equivalents, and replicate accessibility attributes (`aria-current="page"` and `aria-hidden="true"`) to both versions in tandem.
