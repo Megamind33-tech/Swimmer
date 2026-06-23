@@ -1,0 +1,3 @@
+## 2024-06-23 - Accessible Navigation Pattern
+**Learning:** In duplicate responsive structures (e.g., separate desktop and mobile nav bars), it's easy to miss adding accessibility attributes like `aria-current="page"` and `aria-label` to both sets of elements. Also, Lucide icons rendered without text inside buttons need explicit `aria-hidden="true"` to avoid redundant announcements.
+**Action:** When working on navigation or duplicate responsive elements, systematically apply `aria-label`, `title`, `aria-hidden` (on decorative elements), and stateful attributes like `aria-current` to ensure parity across all views.
