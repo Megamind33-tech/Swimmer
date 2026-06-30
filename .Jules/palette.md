@@ -1,0 +1,3 @@
+## 2025-03-05 - Responsive UX Parity in Navigation
+**Learning:** When adding accessibility features (like aria-label and aria-current) to UI components with duplicate responsive markup (separate desktop and mobile implementations), it is critical to apply them consistently across both structures to prevent severe regressions on different devices.
+**Action:** Always check for and update all responsive variations of a component (e.g., landscape vs portrait nav) when implementing accessibility enhancements.
