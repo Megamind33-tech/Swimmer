@@ -1,0 +1,3 @@
+## 2026-07-03 - Consistent ARIA Attributes on Responsive Duplicates
+**Learning:** When UI elements like navigation buttons are duplicated for responsive structural reasons (e.g., separate desktop and mobile implementations), screen readers and assistive technologies will encounter both if not properly managed, or may read inconsistently if one set has ARIA attributes and the other does not.
+**Action:** Always ensure that `aria-label`, `aria-hidden`, and `aria-current` properties are applied consistently across all structurally duplicated versions of a UI component to prevent accessibility regressions or confusion.
